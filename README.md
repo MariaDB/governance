@@ -11,7 +11,6 @@ The goal of this repository is to provide a clear, transparent home for the rule
 - [Response Times](response-times.md)
 - [Committers](committers.md)
 - [Maintainers](maintainers.md)
-- [Security policy](security-policy.md)
 - [Deprecation policy](deprecation-policy.md)
 - [Quality Development Rules](quality-development-rules.md)
 - [AI contribution policy](ai-policy.md)

@@ -8,7 +8,6 @@ This document describes how MariaDB Server is governed: the roles people hold, h
 [Maintainers](maintainers.md),
 [Quality Development Rules](quality-development-rules.md),
 [Response Times](response-times.md),
-[Security Policy](security-policy.md),
 and others.
 
 ## 1. Roles
