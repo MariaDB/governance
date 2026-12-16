@@ -7,7 +7,6 @@ This repository contains the governance, policies, and related documents for the
 The goal of this repository is to provide a clear, transparent home for the rules and processes that help the MariaDB community and contributors collaborate effectively. It includes the following documents:
 
 - [Governance of MariaDB Server](governance.md)
-- [Code of Conduct](code-of-conduct.md)
 - [Response Times](response-times.md)
 - [Committers](committers.md)
 - [Maintainers](maintainers.md)
