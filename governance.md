@@ -2,7 +2,6 @@
 
 This document describes how MariaDB Server is governed: the roles people hold, how maintainers are appointed and removed, how decisions are made, what a maintainer may do alone, and how disagreements and non-responses are resolved. It applies to every maintainer of every subsystem equally, regardless of employer or affiliation. It does not cover individual procedures, policies, and standards, such as
 [AI Policy](ai-policy.md),
-[Code of Conduct](code-of-conduct.md),
 [Committers](committers.md),
 [Deprecation Policy](deprecation-policy.md),
 [Maintainers](maintainers.md),
@@ -24,6 +23,8 @@ and others.
 
 All maintainers and stewards together form a **Maintainer Council**.
 
+The MariaDB Foundation maintains the Code of Conduct; it applies to everyone in the project.
+
 ## 2. Maintainers
 
 ### 2.1 Becoming a maintainer
@@ -38,7 +39,7 @@ A person ceases to be a maintainer in one of the three ways:
 
 * A maintainer can be removed for inactivity. This means not fulfilling their project duties for a [specified period of time](response-times.md) without a prior notice. Inactive maintainers have no responsibilities or decision powers but may be reinstated on return.
 
-* A maintainer can be removed for cause. That is for serious or repeated breach of the maintainer responsibilities or [Code of Conduct](code-of-conduct.md). This is an extreme measure and should only happen when there is no other way to ensure the continued maintenance of the subsystem at the appropriate quality level.
+* A maintainer can be removed for cause. That is for serious or repeated breach of the maintainer responsibilities or [Code of Conduct (https://mariadb.org/about/code-of-conduct/). This is an extreme measure and should only happen when there is no other way to ensure the continued maintenance of the subsystem at the appropriate quality level.
 
 ### 2.3 Subsystems without a maintainer (orphaned)
 
