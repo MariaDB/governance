@@ -39,7 +39,7 @@ A person ceases to be a maintainer in one of the three ways:
 
 * A maintainer can be removed for inactivity. This means not fulfilling their project duties for a [specified period of time](response-times.md) without a prior notice. Inactive maintainers have no responsibilities or decision powers but may be reinstated on return.
 
-* A maintainer can be removed for cause. That is for serious or repeated breach of the maintainer responsibilities or [Code of Conduct (https://mariadb.org/about/code-of-conduct/). This is an extreme measure and should only happen when there is no other way to ensure the continued maintenance of the subsystem at the appropriate quality level.
+* A maintainer can be removed for cause. That is for serious or repeated breach of the maintainer responsibilities or [Code of Conduct](https://mariadb.org/about/code-of-conduct/). This is an extreme measure and should only happen when there is no other way to ensure the continued maintenance of the subsystem at the appropriate quality level.
 
 ### 2.3 Subsystems without a maintainer (orphaned)
 
