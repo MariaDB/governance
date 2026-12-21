@@ -7,7 +7,9 @@ This document describes how MariaDB Server is governed: the roles people hold, h
 [Maintainers](maintainers.md),
 [Quality Development Rules](quality-development-rules.md),
 [Response Times](response-times.md),
-and others.
+and others. This document prevails over them.
+
+This document and the Maintainer Council operate under the authority of the governing parties: the MariaDB Foundation, responsible for the adoption, openness and continuity of MariaDB Server, and the Primary Sponsor, the entity that, with its affiliates, makes most code contributions to MariaDB Server. The Primary Sponsor's role passes to its successor. This document does not limit the governing parties' intellectual property rights or anyone's employment or other contractual obligations.
 
 ## 1. Roles
 
@@ -23,7 +25,7 @@ and others.
 
 All maintainers and stewards together form a **Maintainer Council**.
 
-The MariaDB Foundation maintains the Code of Conduct; it applies to everyone in the project.
+The MariaDB Foundation maintains the Security Policy and Code of Conduct under the governing parties' oversight; they apply to everyone in the project.
 
 ## 2. Maintainers
 
@@ -49,7 +51,7 @@ When a subsystem loses its last maintainer, the stewards [review the subsystem](
 
 ### 3.1 General guidelines
 
-Anyone can decide within the responsibilities of their role. If a subsystem has multiple maintainers they are generally expected to be in agreement on decisions, conflicts must be escalated. Decisions that affect multiple subsystems need all corresponding maintainers to agree. Project-wide decisions are made by the Maintainer Council. Changing the list of subsystems is a project-wide decision. Non-technical aspects might need to involve the MariaDB Foundation.
+Anyone can decide within the responsibilities of their role. If a subsystem has multiple maintainers they are generally expected to be in agreement on decisions, conflicts must be escalated. Decisions that affect multiple subsystems need all corresponding maintainers to agree. Project-wide decisions are made by the Maintainer Council. In case of a tie in a Council vote, the MariaDB Foundation CEO, who must not be a member of the Council, casts the decisive vote. Changing the list of subsystems is a project-wide decision. Non-technical aspects might need to involve the governing parties.
 
 All decisions are explicit — staying silent does not count as an approval — and recorded — on Github or in Jira.
 
@@ -59,8 +61,18 @@ Anyone can escalate by promoting the decision from the reviewer to the maintaine
 
 When maintainers cannot reach a decision, they can ask a steward to be a tie-breaker. Any single steward can do it.
 
-A conflict between stewards is resolved by voting in the Council, simple majority rule. Changes to this document require a 2/3rd supermajority. In case of a tie, the MariaDB Foundation CEO, who must not be a member of the Council, casts the decisive vote.
+A conflict between stewards is resolved by voting in the Council, simple majority rule. Changes to this document are made by the governing parties after consulting the Council and published, with the Council's view, at least 30 days before taking effect.
 
 ### 3.3 Veto right
 
 Every Council member has a veto right that they can invoke at most once every three years in Council decision making. A veto halts the decision and forces the Council to reconsider it. A veto can be overridden by a 2/3rd supermajority. A veto and its reasons are recorded.
+
+### 3.4 Accountability
+
+The Council promptly informs the governing parties in writing of significant decisions, newly orphaned subsystems and significant concerns about a subsystem's health, and reports on the state of the codebase on request.
+
+### 3.5 Decisions of the governing parties
+
+The MariaDB Foundation is represented by its CEO and the Primary Sponsor by one named representative, neither of whom may sit on the Council. Either governing party or the Council may propose a decision of the governing parties. They decide jointly and in writing; until they agree, nothing changes. When consulted, the Council responds within 10 working days. Every decision is recorded in the decision log with the Council's input.
+
+If at least half of the Council asks within 10 working days, with stated technical reasons, to reconsider a decision taken after consulting it, the governing parties pause implementation once for up to 10 working days, review the objections with the stewards, and publish a written response in the decision log before finalizing it.

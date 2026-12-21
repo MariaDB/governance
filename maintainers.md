@@ -34,13 +34,14 @@ See [here](lists/maintainers.md)
 
 Each subsystem specifies:
 
-* **Scope** — what the subsystem covers; optionally the source paths or directories it owns.  
-* **Status** — one of: Active (fully maintained, new features accepted) · Maintained (fixes only, limited new development) · Retired (removed). Can be optionally followed by any of: Orphaned (no permanent maintainer; under interim coverage until resolved — see [Governance. Orphaned subsystems](#orphaned-subsystems)) · Deprecated (intended for removal; see [Deprecating and retiring](#deprecating-and-retiring-a-subsystem)).  
+* **Scope** — what the subsystem covers; optionally the source paths or directories it owns.
+* **Status** — one of: Active (fully maintained, new features accepted) · Maintained (fixes only, limited new development) · Retired (removed). Can be optionally followed by any of: Orphaned (no permanent maintainer; under interim coverage
+until resolved — see [Governance. Orphaned subsystems](#orphaned-subsystems)) · Deprecated (intended for removal; see [Deprecating and retiring](#deprecating-and-retiring-a-subsystem)).
 * **Jira project / component** — where the subsystem's issues are tracked.
 
 Additionally not retired subsystems specify:
 
-* **Maintainer(s)** — name, affiliation, and contact. Affiliation is recorded for transparency only and confers no difference in authority ([Governance](governance.md)).  
+* **Maintainer(s)** — name, affiliation, and contact. Affiliation is recorded for transparency only and confers no difference in authority ([Governance](governance.md)).
 * **List / channel** — the mailing list or channel where the subsystem works in the open. Doesn’t need to be specified if it’s [developers@lists.mariadb.org](mailto:developers@lists.mariadb.org)
 
 Affiliation values: Community · MariaDB plc · \[Other company\].
@@ -59,10 +60,10 @@ Additions, removals, emeritus transitions, and subsystem status changes are reco
 
 ## Maintainer Council
 
-Maintainer Council is a body consisting of all maintainers and stewards. It makes decisions that affect the whole project. For example, changing documents in the [governance](https://github.com/MariaDB/governance) repository affect the whole project and require Maintainer Council decision.
+Maintainer Council is a body consisting of all maintainers and stewards. It makes decisions that affect the whole project. For example, changing documents in the [governance](https://github.com/MariaDB/governance) repository, other than Governance, affects the whole project and requires a Maintainer Council decision.
 
 ### Voting and Recording decisions
 
 As all the documents and membership lists are stored in github, all changes to them are done via pull requests and both voting and approvals happen by approving the corresponding pull requests.
 
-Technical changes, like fixing a typo, and changes to the lists of [committers](lists/committers.md) or [reviewers](lists/reviewers.md) require one approval. Changes to all other documents except [Governance](governance.md) require a simple majority approval, and changes to the [Governance](governance.md) must be approved by a 2/3rd supermajority. Also see [Response Times](response-times.md).
+Technical changes, like fixing a typo, and changes to the lists of [committers](lists/committers.md) or [reviewers](lists/reviewers.md) require at least one approval. Changes to all other documents except [Governance](governance.md) require a simple majority approval, and changes to the [Governance](governance.md) follow Governance, section 3.2. Also see [Response Times](response-times.md).
